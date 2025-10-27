@@ -1,17 +1,8 @@
-```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
-
-# Dependencies
-.julia/
-*.julia/
-
-# Logs and temp files
-*.log
+```gitignore
+# PowerShell/Windows specific
 *.tmp
+*.log
+Thumbs.db
 
 # Environment
 .env
@@ -19,5 +10,11 @@
 *.env.*
 
 # Editors
-.julia/config/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
 ```
