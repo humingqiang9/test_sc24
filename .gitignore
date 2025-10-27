@@ -1,3 +1,1 @@
-```
-# Configuration and source files only - no build artifacts, dependencies, or temp files to ignore
-```
+Nothing to output - the added file 'user_creation_recipe.rb' is a source code file and should not be ignored.
