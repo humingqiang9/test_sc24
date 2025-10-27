@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The added file `get_processes.ps1` is a PowerShell script file, which is source code and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+Nothing to output - the added file 'find_email.pl' is a source code file (.pl extension indicates Perl script) and should not be ignored according to the rules.
