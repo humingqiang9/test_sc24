@@ -1,33 +1,29 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.adb
+```gitignore
+# Image files (if they are build artifacts or temporary)
+*.png
 
-# Logs and temp files
+# Python build artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# R build artifacts
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+*~
 
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+.env.*
 ```
