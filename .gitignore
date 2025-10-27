@@ -1,13 +1,20 @@
 ```
 # Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
+*.fs
+*.fsi
+*.fsx
+*.dll
+*.exe
+*.pdb
+*.cache
+*.build
+*.tmp
 
 # Dependencies
-.julia/
-*.julia/
+.paket/
+packages/
+bin/
+obj/
 
 # Logs and temp files
 *.log
@@ -19,5 +26,12 @@
 *.env.*
 
 # Editors
-.julia/config/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
