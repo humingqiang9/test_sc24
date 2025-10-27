@@ -1,4 +1,9 @@
 ```
-# Compiled and build artifacts
-*.ex
+# Environment
+.env
+.env.local
+*.env.*
+
+# Configuration files
+server_config_*.json
 ```
