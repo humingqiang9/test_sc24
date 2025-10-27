@@ -1,3 +1,17 @@
 ```
-# Configuration and source files only - no build artifacts, dependencies, or temp files to ignore
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
