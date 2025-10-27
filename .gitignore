@@ -1,43 +1,15 @@
+```
 # Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
+dist/
+build/
+target/
 *.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+*.jar
+*.war
 *.zip
 *.gz
 *.tar
@@ -61,6 +33,31 @@ htmlcov/
 *.tar.xz
 *.tar.zst
 
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
 # Python specific
 *.pyc
 __pycache__/
@@ -68,24 +65,25 @@ __pycache__/
 *.pyd
 .Python
 *.so
-
-# R specific
-.Rproj.user/
-.Rhistory
-.RData
-*.RData
-*.rds
-*.Rds
-*.rda
-*.Rda
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Cache directories
+*.egg-info/
+.eggs/
 .mypy_cache/
 .pytest_cache/
-.cargo/
+.tox/
+.coverage
+
+# Node.js specific
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+.nyc_output/
+coverage/
+*.lcov
+
+# System files
+.DS_Store
+Thumbs.db
+```
