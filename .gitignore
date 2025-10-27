@@ -1,1 +1,22 @@
-Nothing should be ignored based on the provided file changes. The added file 'family_facts.pl' is a source code file (Prolog) and does not fall under any of the categories that should be ignored according to the rules.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
