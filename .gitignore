@@ -1,1 +1,37 @@
-(random_string_variable_abc123.hcl is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```fsharp
+# Build artifacts
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Dependencies
+packages/
+lib/
+bin/
+obj/
+
+# Editor/IDE
+.vs/
+.vscod/
+.vscode/
+*.swp
+*.tmp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
