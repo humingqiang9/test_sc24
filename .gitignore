@@ -1,4 +1,6 @@
 ```
-# Compiled and build artifacts
-*.ex
+# Compiled files
+*.class
+# Temp files
+*.tmp
 ```
