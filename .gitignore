@@ -1,39 +1,42 @@
-```
-# Dependencies
-node_modules/
+```powershell
+# PowerShell session files
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
 
-# Package lock files
-package-lock.json
+# Temporary files
+*.tmp
+*.temp
+*.log
 
-# Environment files
+# Environment and config
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# OS generated files
+.DS_Store
+Thumbs.db
 
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python
+# Dependencies and build artifacts (if any PowerShell-specific ones exist)
+node_modules/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
-# Build directories
-dist/
-build/
-target/
-
-# Coverage
+# Coverage and test results
 coverage/
 htmlcov/
 .coverage
+*.coverage
 
 # Compressed files
 *.zip
