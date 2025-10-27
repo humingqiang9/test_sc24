@@ -1,6 +1,70 @@
 ```
-# Compiled files
-*.class
-# Temp files
+# Dependency directories
+zig-linux-x86_64-0.13.0/
+
+# Compressed files
+*.tar.xz
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+build/
+dist/
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Virtual environments
+venv/
+.venv/
+
+# Node.js
+node_modules/
+
+# Java/Gradle
+target/
+.gradle/
+
+# MyPy
+.mypy_cache/
+
+# PyTest
+.pytest_cache/
+
+# Temporary text files
 *.tmp
 ```
