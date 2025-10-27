@@ -1,9 +1,3 @@
-```
-# GraphQL schema files are source code - don't ignore them
-# schema_d07229f37253daee.graphql
-# user_schema.graphql
-```
+Nothing should be ignored in this case, as only a Java source file was added without any build artifacts, dependencies, or temporary files.
 
-Wait, I need to reconsider. The GraphQL files are source code files that should be tracked, not ignored. Since the change list only contains source files (.graphql) and no build artifacts, dependencies, or temp files, the .gitignore should remain empty.
-
-(empty - output nothing)
+(empty output)
