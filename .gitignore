@@ -1,3 +1,33 @@
 ```
-*.vba
+# Dependencies
+.gradle/
+build/
+target/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.aar
+
+# Gradle
+.gradle/
+build/
+!gradle.properties
+!build.gradle.kts
+!settings.gradle.kts
 ```
