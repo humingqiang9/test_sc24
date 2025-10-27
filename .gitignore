@@ -1,4 +1,21 @@
-```bash
-# Temporary shell scripts
-*_*.sh
+```
+# Compiled and build artifacts
+*.class
+
+# Dependencies
+lib/
+libs/
+target/
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
