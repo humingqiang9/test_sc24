@@ -1,4 +1,1 @@
-```
-# Compiled files
-*.class
-```
+Nothing needs to be added to the .gitignore file based on the provided changes. The added files (get_user_info.sh, get_user_info_powershell.sh) are shell scripts and should be tracked in version control.
