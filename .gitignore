@@ -1,1 +1,55 @@
-Nothing should be ignored based on the provided file changes. The added file `mysql_query_0k9tw3io.py` is a source code file that should be tracked in version control.
+```
+# Docker related
+*.dockerignore
+.dockerenv
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Dependencies
+requirements.txt.bak
+requirements-dev.txt
+requirements-test.txt
+
+# Logs
+*.log
+*.log.*
+
+# Environment
+.env
+.env.local
+.env.*
+.envrc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Build/dist
+build/
+dist/
+*.egg
+*.egg-info/
+.tox/
+.coverage
+htmlcov/
+.coverage.*
+.nyc_output
+coverage/
+```
