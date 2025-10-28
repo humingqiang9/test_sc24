@@ -1,1 +1,30 @@
-Nothing needs to be ignored since only a Ruby source file (.rb) was added and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.exe
+*.out
+
+# Dependencies
+*.mod
+**/build/
+**/dist/
+**/bin/
+**/lib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Fortran specific
+*.mod
+*.smod
+*.f90~
+*.f~
+```
