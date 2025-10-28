@@ -1,1 +1,7 @@
-Nothing to output - the change list contains only a source file (.py) with no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# SQL query files (if they are temporary/generated)
+*.sql
+
+# If these are build artifacts or temporary files, ignore them
+*_query_*.sql
+```
