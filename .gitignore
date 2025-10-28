@@ -1,12 +1,7 @@
 ```
 # Compiled and build artifacts
-*.html
-
-# Logs and temp files
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.o
+*.obj
+*.out
+sort_array_*
 ```
