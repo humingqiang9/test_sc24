@@ -1,55 +1,28 @@
 ```
-# Docker related
-*.dockerignore
-.dockerenv
-
-# Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.ENV
-.venv.bak/
-pip-log.txt
-pip-delete-this-directory.txt
+# Compiled files
+*.class
 
 # Dependencies
-requirements.txt.bak
-requirements-dev.txt
-requirements-test.txt
+__pycache__/
+*.pyc
+*.pyo
 
-# Logs
+# Logs and temp files
 *.log
-*.log.*
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
-.envrc
+*.env.*
 
-# IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
 
-# Build/dist
-build/
+# Build artifacts
 dist/
-*.egg
-*.egg-info/
-.tox/
-.coverage
-htmlcov/
-.coverage.*
-.nyc_output
-coverage/
+build/
+target/
 ```
