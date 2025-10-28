@@ -1,11 +1,16 @@
 ```
-# PHP compiled files
-*.php~
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Environment and temp files
+# Virtual environments
+venv/
+.venv/
 .env
 .env.local
-*.tmp
+*.env.*
+
+# Logs
 *.log
 
 # Editor/IDE files
@@ -13,32 +18,19 @@
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Distribution files
+dist/
+build/
+*.egg-info/
 ```
