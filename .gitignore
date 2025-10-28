@@ -1,4 +1,8 @@
 ```
-# Generated from file changes
-*.thrift
+# Configuration and compose files
+*.yml
+*.yaml
+
+# Docker
+docker-compose-*.yml
 ```
