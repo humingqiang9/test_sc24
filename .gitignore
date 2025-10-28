@@ -1,8 +1,31 @@
 ```
-# Configuration and deployment files
-*.yaml
-*.yml
+# Compiled files
+*.class
 
-# Kubernetes related
-k8s-*.yaml
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+build/
+dist/
+target/
 ```
