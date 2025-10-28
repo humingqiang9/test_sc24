@@ -1,3 +1,9 @@
 ```
-test_string_reversal_12345.py
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files
+db_config.ini
 ```
