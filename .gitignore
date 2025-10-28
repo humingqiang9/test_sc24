@@ -1,1 +1,32 @@
-Nothing should be ignored based on the provided file changes. The list contains only a single Lua source file (`circle_area_4713.lua`) which is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+.DS_Store
+Thumbs.db
+```
