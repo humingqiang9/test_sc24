@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The added file 'family_facts.pl' is a source code file (Prolog) and does not fall under any of the categories that should be ignored according to the rules.
+```
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+venv/
+.venv/
+```
