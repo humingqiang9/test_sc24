@@ -1,23 +1,32 @@
-```bash
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
+```
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
+*.swo
 .DS_Store
 Thumbs.db
-
-# Compressed files
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+dist/
+build/
+node_modules/
+venv/
+.venv/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
 *.zip
 *.gz
 *.tar
