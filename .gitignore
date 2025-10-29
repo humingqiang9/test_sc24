@@ -1,39 +1,81 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.chi
-*.chs.h
-*.dyn_o
-*.p_o
-*.s
-*.dump
-*.prof
-*.vobj
-*.cache
+# PHP compiled files
+*.php~
 
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-cabal-dev/
-dist/
-dist-newstyle/
-.direnv/
-.ghc.environment.*
+# Backup files
+*~
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Editors
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
+# OS files
 .DS_Store
 Thumbs.db
+
+# Cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies
+node_modules/
+vendor/
+composer.lock
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Test files
+.phpunit.result.cache
+
+# Zip/compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
