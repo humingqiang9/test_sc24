@@ -1,35 +1,67 @@
 ```
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
+# Compiled and build artifacts
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.obj
+*.o
+*.a
+*.lib
+*.so
+*.dylib
+*.class
+*.jar
+*.war
+*.ear
 
 # Dependencies
+.paket/
+packages/
 node_modules/
 venv/
 .venv/
 __pycache__/
-.mypy_cache/
+*.egg-info/
+.Python/
 .pytest_cache/
-.jenkins/
+.mypy_cache/
+.tox/
+.coverage
+coverage/
 
-# Build artifacts
-dist/
-build/
+# Build directories
+bin/
+obj/
+out/
 target/
+build/
+dist/
+release/
+debug/
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
-
-# System files
+*.swp
+*.swo
+*.tmp
+*.log
 .DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 ```
