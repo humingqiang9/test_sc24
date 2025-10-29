@@ -1,6 +1,20 @@
-```
-# Compiled files
-*.class
-# Temp files
+```bash
+# PowerShell and shell script related
+*.ps1~
+*.sh~
 *.tmp
+
+# Environment and config
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Backup and temp files
+*.bak
+*.swp
+*.swo
+*~
 ```
