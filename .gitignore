@@ -1,3 +1,5 @@
-```
-# Configuration and source files only - no build artifacts, dependencies, or temp files to ignore
+(date-formatter.pipe.ts is a source file, so no ignores needed)
+
+```ts
+
 ```
