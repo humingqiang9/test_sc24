@@ -1,33 +1,38 @@
 ```
+# Compiled and build artifacts
+*.jl.c
+*.jl.so
+*.o
+*.obj
+*.out
+
 # Dependencies
-.gradle/
-build/
-target/
+julia-*/
+.julia/
+.jl/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-
 # Editors
 .vscode/
 .idea/
 *.swp
+*.swo
 
-# Compiled files
-*.class
-*.jar
-*.war
-*.aar
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-# Gradle
-.gradle/
-build/
-!gradle.properties
-!build.gradle.kts
-!settings.gradle.kts
+# System
+.DS_Store
+Thumbs.db
 ```
