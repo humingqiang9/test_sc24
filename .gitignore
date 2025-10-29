@@ -1,4 +1,17 @@
-```bash
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV/
+
+# Logs
+*.log
+
 # Temporary files
 *.tmp
 *.swp
@@ -9,12 +22,37 @@
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
 
-# System files
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.class
+
+# Dependency directories
+node_modules/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
 # Compressed files
 *.zip
