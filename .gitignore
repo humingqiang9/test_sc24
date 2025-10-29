@@ -1,4 +1,11 @@
 ```
-# CI/CD
-.github/
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 ```
