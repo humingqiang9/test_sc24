@@ -1,1 +1,4 @@
-Nothing should be ignored since the added files are all Python source code files (.py) which are legitimate project files that should be tracked in version control.
+```
+# GraphQL files are source files - no need to ignore them
+# The added .graphql files should be version controlled
+```
