@@ -1,1 +1,11 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a single Java source file being added.
+```
+# Compiled files
+*.class
+# Scala compiled files
+*.scala.bak
+*.sc.bak
+# Temporary/backup files
+*.tmp
+*.swp
+*.swo
+```
