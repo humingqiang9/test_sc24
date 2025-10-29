@@ -1,1 +1,4 @@
-(empty)
+```
+# GraphQL schema files are source code - not ignoring them
+# Only preserving any existing relevant rules
+```
