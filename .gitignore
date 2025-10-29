@@ -1,48 +1,32 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.exe
+*.out
 *.o
 *.obj
-*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.dune/
+.opam/
+esy.lock/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-*.so
-.PyInstaller/
-dist/
-build/
-*.egg-info/
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.merlin
 ```
