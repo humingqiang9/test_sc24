@@ -1,4 +1,7 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.o
+*.obj
+*.out
+sort_array
 ```
