@@ -1,4 +1,12 @@
 ```
-# Log files
-*.txt
+*.rb~
+*.rbc
+*.gem
+.bundle/
+vendor/bundle/
+coverage/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
 ```
