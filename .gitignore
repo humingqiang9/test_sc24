@@ -1,35 +1,4 @@
 ```
 # Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmxs
-*.o
-*.a
-*.so
-*.exe
-*.dll
-*.out
-
-# Dependencies
-_dbuild/
-.opam/
-esy.lock/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# OCaml specific
-*.annot
-*.cmt
-*.cmti
-*.merlin
+*.proto
 ```
