@@ -1,4 +1,10 @@
 ```
-# Jenkins artifacts
-Jenkinsfile
+# Compiled and build artifacts
+*.php~
+
+# Backup files
+*~
+
+# Original rules preserved
+*.log
 ```
