@@ -1,4 +1,37 @@
-```
-# Compiled files
-*.class
+```rust
+# Compiled and build artifacts
+*.rs.bk
+*.rlib
+*.so
+*.dylib
+*.dll
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.out
+
+# Dependencies
+target/
+vendor/
+.cargo/
+.cargo-lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
