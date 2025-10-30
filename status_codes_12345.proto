@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package status;
+
+// 定义状态码枚举
+enum StatusCode {
+  // 成功状态
+  SUCCESS = 0;
+  
+  // 通用错误状态
+  UNKNOWN_ERROR = 1;
+  INVALID_ARGUMENT = 2;
+  RESOURCE_NOT_FOUND = 3;
+  PERMISSION_DENIED = 4;
+  ALREADY_EXISTS = 5;
+  UNAUTHENTICATED = 6;
+  
+  // 业务相关状态
+  USER_NOT_FOUND = 100;
+  USER_DISABLED = 101;
+  ACCOUNT_LOCKED = 102;
+  
+  // 系统相关状态
+  SYSTEM_ERROR = 200;
+  SERVICE_UNAVAILABLE = 201;
+  TIMEOUT = 202;
+  
+  // 数据相关状态
+  DATA_VALIDATION_FAILED = 300;
+  DATABASE_ERROR = 301;
+}
