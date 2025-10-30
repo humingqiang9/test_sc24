@@ -1,5 +1,47 @@
-(date-formatter.pipe.ts is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-```ts
+# Dependencies
+lib/
+target/
+*.jar
+*.war
+*.ear
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Gradle
+.gradle/
+build/
+
+# SBT
+project/
+target/
+lib_managed/
+src_managed/
+test-results/
 ```
