@@ -1,1 +1,1 @@
-Nothing to output - the added file 'user_creation_recipe.rb' is a source code file and should not be ignored.
+Nothing should be ignored based on the provided file changes. The added file `get_system_info.ps1` is a PowerShell script file, which is source code and should be tracked in version control.
