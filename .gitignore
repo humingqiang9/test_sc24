@@ -1,20 +1,20 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Test files
-test_*.yml
+# Dependencies
+vendor/
+*.mod
+*.sum
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 
@@ -22,53 +22,37 @@ test_*.yml
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-env/
-ENV/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/refs/replace/
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
+# Environment
+.env
+.env.local
+*.env.*
 
-# Build artifacts
-dist/
-build/
-*.egg
-*.egg-info/
-.installed.cfg
-*.egg-info/
-*.eggs/
-*.eggs/
-.eggs/
-eggs/
-parts/
-develop-eggs/
-downloads/
-src/
-var/
-bin/
-sdist/
-bdist/
-bdist.*
- eggs/
-.installed.cfg
-lib/
-lib64/
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compression
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
