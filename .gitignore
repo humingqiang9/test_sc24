@@ -1,18 +1,10 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Temporary output files
+*.txt
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Package files
+*.deb
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# F# specific
+*.fsx
 ```
