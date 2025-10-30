@@ -1,8 +1,1 @@
-```yaml
-# Configuration and task files
-*.yml
-*.yaml
-
-# Ansible specific
-ansible_task.yml
-```
+Nothing should be ignored based on the provided file changes, as they only contain source code files (.rb files) without any build artifacts, dependencies, or temporary files.
