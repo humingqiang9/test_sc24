@@ -1,8 +1,22 @@
-```yaml
-# Configuration and task files
-*.yml
-*.yaml
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
 
-# Ansible specific
-ansible_task.yml
+# Dependencies
+.julia/
+.julia-*/
+deps/
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.jl_ls/
 ```
