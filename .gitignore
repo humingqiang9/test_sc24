@@ -1,61 +1,41 @@
 ```
-# PHP compiled files
-*.php~
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Backup files
-*~
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS files
+# System files
 .DS_Store
 Thumbs.db
 
-# Cache directories
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts
-dist/
-build/
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-
-# Dependencies
-node_modules/
-vendor/
-composer.lock
-
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# Test files
-.phpunit.result.cache
-
-# Zip/compressed files
+# Common compressed files
 *.zip
 *.gz
 *.tar
@@ -78,4 +58,9 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 ```
