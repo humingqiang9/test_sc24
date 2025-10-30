@@ -1,3 +1,1 @@
-(date_time_8aaa770d.ps1 is a PowerShell script file, which is a source code file, so it should not be added to .gitignore)
-
-(empty)
+Nothing needs to be added to .gitignore for this change list, as it only contains a Ruby source file (.rb) which should not be ignored.
