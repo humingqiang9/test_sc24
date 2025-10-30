@@ -1,0 +1,25 @@
+---
+- name: Restart specified service
+  hosts: all
+  become: true
+  vars:
+    target_service: nginx  # Default service, can be overridden
+  tasks:
+    - name: Check if service exists
+      stat:
+        path: "/etc/systemd/system/{{ target_service }}.service"
+      register: service_file
+      
+    - name: Restart service if it exists
+      systemd:
+        name: "{{ target_service }}"
+        state: restarted
+        daemon_reload: yes
+      when: service_file.stat.exists
+      notify: Check service status
+
+  handlers:
+    - name: Check service status
+      systemd:
+        name: "{{ target_service }}"
+        state: started
