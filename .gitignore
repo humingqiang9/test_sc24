@@ -1,4 +1,4 @@
 ```
-# Configuration files
-*.hcl
+# GraphQL schema files
+*.graphql
 ```
