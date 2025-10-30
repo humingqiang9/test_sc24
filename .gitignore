@@ -1,10 +1,5 @@
 ```
-# Compiled and build artifacts
-*.php~
-
-# Backup files
-*~
-
-# Original rules preserved
-*.log
+*.sh.swp
+*.sh.swo
+*.tmp
 ```
