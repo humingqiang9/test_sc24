@@ -1,4 +1,1 @@
-```
-# Generated from file changes
-c994370d2030edb7.thrift
-```
+Nothing should be ignored in this case, as the only change is adding a markdown file (.md), which is a source/config file and not a build artifact, dependency, or temporary file.
