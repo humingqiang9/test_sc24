@@ -1,37 +1,4 @@
-```fsharp
-# Build artifacts
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-
-# Dependencies
-packages/
-lib/
-bin/
-obj/
-
-# Editor/IDE
-.vs/
-.vscod/
-.vscode/
-*.swp
-*.tmp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
+```
+# Compiled and build artifacts
+*.adb
 ```
