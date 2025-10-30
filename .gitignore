@@ -1,4 +1,35 @@
 ```
-# Log files
-*.txt
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+*.par
+
+# Dependencies
+lib/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.bak
+*.old
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution files
+dist/
+build/
+cover_db/
+blib/
 ```
