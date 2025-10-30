@@ -1,8 +1,4 @@
 ```
-# Configuration and deployment files
-*.yaml
-*.yml
-
-# Kubernetes related
-k8s-*.yaml
+# Compiled and build artifacts
+*.r
 ```
