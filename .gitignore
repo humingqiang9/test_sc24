@@ -1,12 +1,11 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-
-# Logs and temp files
-*.log
-*.tmp
+# System files
 *.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
 
 # Environment
 .env
@@ -16,4 +15,7 @@
 # Editors
 .vscode/
 .idea/
+
+# PowerShell
+7d9ccb37dc5b1084.ps1
 ```
