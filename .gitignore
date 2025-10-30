@@ -1,3 +1,11 @@
 ```
-# Configuration and source files only - no build artifacts, dependencies, or temp files to ignore
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 ```
