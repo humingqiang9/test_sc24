@@ -1,23 +1,17 @@
-```yaml
-# Ansible artifacts
-*.retry
-*.log
-
-# General temp files
+```
+# Temp files
 *.tmp
 *.swp
+*.swo
 
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
 # Logs
 *.log
+
+# Random temp files
+random_files/
 ```

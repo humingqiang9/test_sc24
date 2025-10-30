@@ -1,5 +1,8 @@
 # Makefile for C++ project
 
+# Executable name variable
+EXECUTABLE_NAME = main
+
 # Compiler
 CXX = g++
 
@@ -15,7 +18,7 @@ TESTDIR = test
 # Source files (adjust these based on your project)
 SOURCES = $(wildcard $(SRCDIR)/*.cpp)
 OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(OBJDIR)/%.o)
-TARGET = $(BINDIR)/main
+TARGET = $(BINDIR)/$(EXECUTABLE_NAME)
 TEST_TARGET = $(BINDIR)/test
 
 # Default target
@@ -64,4 +67,13 @@ help:
 	@echo "  test   - Run tests"
 	@echo "  clean  - Remove generated files"
 	@echo "  all    - Build the project (default)"
+	@echo "  save-executable-name  - Save executable name to a random file"
 	@echo "  help   - Show this help message"
+
+# Save executable name to random file
+.PHONY: save-executable-name
+save-executable-name:
+	@mkdir -p random_files
+	@random_file=random_files/exec_name_$$(date +%s)_$$$$.txt; \
+	echo "$(EXECUTABLE_NAME)" > $$random_file; \
+	echo "Executable name '$(EXECUTABLE_NAME)' saved to $$random_file"
