@@ -1,7 +1,1 @@
-```
-# Generated/compiled HTML files
-*.html
-
-# If this is a single generated file, you might want to be more specific
-# random_page_*.html
-```
+Nothing should be ignored based on the provided file changes. The only added file is `is_even.ml` which is a source code file and should not be ignored.
