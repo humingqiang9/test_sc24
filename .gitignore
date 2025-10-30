@@ -1,4 +1,11 @@
 ```
-# Configuration files
-*.hcl
+# HTML files (if these are build artifacts)
+*.html
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
