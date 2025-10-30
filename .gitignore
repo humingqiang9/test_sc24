@@ -1,3 +1,16 @@
 ```
+# GraphQL schema files
+*.graphql
+
+# If this is a GraphQL project, also ignore common build artifacts
+schema.graphql
+build/
+dist/
+node_modules/
+.env
+.env.local
+.vscode/
+.idea/
 *.log
+*.tmp
 ```
