@@ -1,11 +1,1 @@
-```
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-```
+Nothing should be ignored based on the provided file changes. The added file 'load_and_summarize.r' is a source code file (.r extension) and should not be ignored.
