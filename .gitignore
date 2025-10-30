@@ -2,18 +2,11 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+.julia/
+.zig-cache/
 
 # Logs and temp files
 *.log
@@ -24,22 +17,8 @@ __pycache__/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
 # Environment
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-target/
 ```
