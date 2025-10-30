@@ -1,1 +1,34 @@
-Nothing should be ignored based on the provided file changes. The list contains only a single Lua source file (`circle_area_4713.lua`) which is a source code file and should not be ignored.
+```
+# Database files
+*.sql
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
+```
