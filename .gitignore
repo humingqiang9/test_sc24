@@ -1,13 +1,14 @@
 ```
 # Compiled and build artifacts
-*.beam
 *.o
 *.obj
+*.mod
+*.smod
+*.exe
 
 # Dependencies
-ebin/
-deps/
-_build/
+build/
+dist/
 
 # Logs and temp files
 *.log
