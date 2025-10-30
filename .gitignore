@@ -1,39 +1,102 @@
-```
+```fsharp
 # Compiled and build artifacts
-*.rds
-*.RData
+*.fsi
+*.fsx
+*.exe
+*.dll
+*.so
 *.o
 *.obj
-*.so
-*.dll
-*.exe
 *.out
+*.pyc
+*.class
+*.a
+*.lib
+*.dylib
+*.jar
+*.war
+*.ear
 
 # Dependencies
-.Rprofile
-.Rproj.user/
-.Rhistory
+node_modules/
+venv/
+.venv/
+__pycache__/
+.pip/
+.tox/
+.coverage
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.nyc_output/
+.npm/
+.yarn/
+.bazel/
+target/
+.gradle/
+.cargo/
+.packages/
+node_modules/
+bower_components/
+julia-*/
+zig*/
+
+# Build directories
+build/
+dist/
+out/
+release/
+debug/
+.DS_Store
+Thumbs.db
 
 # Logs and temp files
 *.log
 *.tmp
+*.temp
 *.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 
 # Environment
-.Renviron
 .env
 .env.local
 .env.*
+!.env.example
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
+.DS_Store
+Thumbs.db
 
-# R-specific
-.Rproj.user/
-.Rhistory
-.RData
-.rds
+# Common compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
