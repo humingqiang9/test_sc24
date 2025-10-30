@@ -1,1 +1,11 @@
-Nothing to output - the added file 'hello_world_function.py' is a source code file and should not be ignored.
+```
+# Temporary shell scripts
+*.sh.swp
+*.sh~
+
+# Process-specific temporary files (if any)
+*.tmp
+
+# Logs
+*.log
+```
