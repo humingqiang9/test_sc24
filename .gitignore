@@ -1,4 +1,5 @@
 ```
-# Executables
-executable_name_Cd1GiE.txt
+# Temp files
+*.tmp
+*.txt
 ```
