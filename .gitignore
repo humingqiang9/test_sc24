@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The added file `mysql_connect_e1050d0da3c71e6b.php` is a PHP source file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Compiled and build artifacts
+*.fs
+```
