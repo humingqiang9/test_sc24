@@ -1,42 +1,47 @@
-```powershell
-# PowerShell session files
-*.ps1xml
-*.psc1
-*.psd1
-*.psm1
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 
-# Temporary files
-*.tmp
-*.temp
+# Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
 
-# Environment and config
+# Environment
 .env
 .env.local
 *.env.*
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editors and IDEs
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Dependencies and build artifacts (if any PowerShell-specific ones exist)
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# System files
+.DS_Store
+Thumbs.db
 
-# Coverage and test results
+# Coverage
 coverage/
 htmlcov/
 .coverage
-*.coverage
 
 # Compressed files
 *.zip
