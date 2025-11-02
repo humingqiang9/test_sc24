@@ -1,37 +1,50 @@
-```fsharp
-# Build artifacts
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
+```
+# Swift build artifacts
+*.swiftmodule
+*.swiftdoc
+*.swiftdeps
+*.sib
+*.sib~
+*.sil
+*.sil~
+*.bc
+*.o
 
-# Dependencies
-packages/
-lib/
-bin/
-obj/
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdatad/
+*.xccheckout
+*.playground/
+*.lproj/
+DerivedData/
+build/
+Build/
 
-# Editor/IDE
-.vs/
-.vscod/
-.vscode/
-*.swp
-*.tmp
+# CocoaPods
+Pods/
+Podfile.lock
 
-# Logs
-*.log
+# Carthage
+Carthage/
+Cartfile.resolved
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Logs
+*.log
 
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
 ```
