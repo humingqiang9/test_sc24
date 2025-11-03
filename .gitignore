@@ -1,5 +1,4 @@
 ```
-# Temp files
-*.tmp
-*.txt
+# Configuration files
+*.hcl
 ```
