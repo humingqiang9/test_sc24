@@ -1,27 +1,31 @@
 ```
 # Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+*.js.map
+*.js.flow
+*.min.js
+*.bundle.js
 
-# Dependencies
-lib/
-libs/
-jars/
-target/
-build/
-dist/
+# Test files
+*test*.js
+test_*.js
+*_test.js
+*.test.js
 
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+*.temp
+*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
 # Editors
 .vscode/
@@ -31,12 +35,5 @@ dist/
 
 # Coverage
 coverage/
-htmlcov/
-.coverage
-
-# Package manager
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+.nyc_output/
 ```
