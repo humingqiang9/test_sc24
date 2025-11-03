@@ -1,3 +1,45 @@
 ```
-# SQL query files - assuming this is a source file, no need to ignore
+# Dart/Flutter
+.dart_tool/
+.packages
+*.dart.js
+*.dart.js.map
+*.part.js
+*.part.js.map
+build/
+.dart_tool/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+.ios/
+.android/
+windows/ephemeral/
+linux/ephemeral/
+macos/ephemeral/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+**/logs
+
+# Dependencies
+node_modules/
+vendor/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+*.nib
+*~.nib
+.nib
+*.swp
+*.swo
+*~
 ```
