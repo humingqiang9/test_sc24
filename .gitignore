@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes, as they are only Python source files (.py) which are source code and not build artifacts, dependencies, or temporary files.
+```
+# Temporary files
+*.tmp
+temp_*.txt
+
+# PowerShell files (if not source code)
+*.ps1
+```
