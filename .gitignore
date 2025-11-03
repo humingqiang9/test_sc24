@@ -1,25 +1,26 @@
 ```
 # Compiled and build artifacts
-*.php~
+*.class
+*.o
+*.obj
+*.bin
+*.lock
 
-# Editor/IDE files
-*.swp
-*.swo
+# Dependencies and build directories
+.gradle/
+target/
+build/
+
+# Logs and temp files
+*.log
 *.tmp
 
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editor directories
+# Editors
 .vscode/
 .idea/
-
-# Backup files
-*~
-\#*\#
 ```
