@@ -1,1 +1,4 @@
-Nothing should be ignored since `query.sql` is a source file and no build artifacts, dependencies, or temp files are present in the changes.
+```
+# VBA specific
+*.vba
+```
