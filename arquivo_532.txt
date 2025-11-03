@@ -1,0 +1,3 @@
+Uma exceção ocorreu: / by zero
+StackTrace:
+ExceptionExample.main(ExceptionExample.java:11)
