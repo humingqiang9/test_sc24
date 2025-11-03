@@ -1,23 +1,32 @@
-```yaml
-# Ansible artifacts
-*.retry
-*.log
+```
+# Compiled and build artifacts
+*.zig.cache/
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# General temp files
+# Dependencies
+.zig-cache/
+zig-cache/
+zig-out/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Environment files
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
 ```
