@@ -42,9 +42,11 @@ htmlcov/
 dist/
 build/
 target/
+.gradle/
+
+# Python specific
 .mypy_cache/
 .pytest_cache/
-.gradle/
 
 # Compressed files
 *.zip
