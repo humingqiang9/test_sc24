@@ -1,12 +1,10 @@
 ```
 # TypeScript/JavaScript build artifacts
-*.js
 *.tsbuildinfo
 dist/
 build/
-lib/
-out/
 coverage/
+.nyc_output/
 
 # Dependencies
 node_modules/
@@ -19,7 +17,7 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -27,36 +25,24 @@ node_modules/
 *.swp
 *.swo
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Python (if applicable)
+# Python artifacts (if any Python in project)
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.pytest_cache/
-.mypy_cache/
+*.so
 
-# Compiled and binary files
-*.o
-*.obj
+# Compiled files
 *.exe
 *.dll
 *.so
 *.a
+*.obj
 *.out
 
 # Compressed files
