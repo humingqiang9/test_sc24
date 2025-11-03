@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The file 'nye9018ue3.py' is a Python source file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would require ignoring.
+Nothing needs to be added to .gitignore for this change list. The only file added is a Vue component file (.vue), which is source code and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes.
