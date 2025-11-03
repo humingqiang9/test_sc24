@@ -1,28 +1,42 @@
-```bash
-# Environment
+```
+# Build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.pyc
+__pycache__/
+*.class
+
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editors and IDE
 .vscode/
 .idea/
-
-# Backup and temp files
-*~
-*.bak
-*.backup
+*.swp
+*.swo
 *.tmp
-*.temp
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
