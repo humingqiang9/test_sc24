@@ -1,4 +1,36 @@
 ```
-# Compiled and build artifacts
-*.ex
+# Temporary/Generated files
+*.tmp
+*.yaml
+*.yml
+
+# Environment and config
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+target/
+*.out
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
