@@ -1,35 +1,7 @@
-```fsharp
-# F# specific ignores
-*.fsproj.user
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.cache
-*.log
+```
+# Temporary files
 *.tmp
 
-# Build output
-bin/
-obj/
-out/
-dist/
-
-# Dependencies
-packages/
-.nuget/
-.paket/
-
-# Editor files
-.vs/
-*.userprefs
-*.suo
-*.user
-*.sln.docstates
-
-# Temporary files
-*~
-.#*
-.DS_Store
-Thumbs.db
+# JSON files that appear to be temporary/generated
+*.json
 ```
