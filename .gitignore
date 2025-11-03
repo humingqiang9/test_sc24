@@ -1,1 +1,34 @@
-Nothing to ignore - the change list contains only a source code file (.swift) which should not be ignored.
+```
+# JSON files that appear to be build artifacts or temporary files
+*.json
+
+# Environment and config files that might contain sensitive data
+.env
+.env.local
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories
+dist/
+build/
+target/
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+```
