@@ -1,9 +1,7 @@
 ```
-# Environment
-.env
-.env.local
-*.env.*
-
-# Configuration files
-server_config_*.json
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.Rproj
 ```
