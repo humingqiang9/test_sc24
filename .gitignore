@@ -1,8 +1,3 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-.terraform.lock.hcl
+# GraphQL schema files are source files - not ignoring them
 ```
