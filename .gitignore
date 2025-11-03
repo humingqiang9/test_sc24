@@ -1,1 +1,1 @@
-Nothing to output - the added file 'ptoydsft.py' is a source code file and should not be ignored.
+Nothing should be ignored in this case, as the only change is adding a SQL file which is a source code file and should be tracked in version control.
