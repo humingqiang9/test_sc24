@@ -1,12 +1,1 @@
-```
-# Compiled and build artifacts
-*.html
-
-# Logs and temp files
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Nothing should be ignored based on the provided file changes. The only added file is a Haskell source file (.hs), which is a source code file and should not be ignored.
