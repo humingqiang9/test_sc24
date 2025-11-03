@@ -1,25 +1,12 @@
-```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
+```bash
+# Temporary and backup scripts
+*.sh.swp
+*.sh~
+backup_script.sh
+d57010781b6910ff.sh
 
-# Dependencies
-ebin/
-deps/
-_build/
-
-# Logs and temp files
-*.log
+# General temp files
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+*~
 ```
