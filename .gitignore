@@ -1,1 +1,14 @@
-Nothing should be ignored since only a source code file (.nim) was added without any build artifacts, dependencies, or temporary files.
+```
+# Terraform
+.terraform/
+terraform.tfstate
+*.tfstate
+*.tfstate.*
+
+# Compressed files
+*.zip
+
+# Temporary files
+*.tmp
+mtEPGldNqd.txt
+```
