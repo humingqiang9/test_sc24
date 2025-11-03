@@ -1,4 +1,4 @@
 ```
-*.tmp
-*.fs
+# Terraform files
+*.tf
 ```
