@@ -1,1 +1,23 @@
-Nothing to output - the added file 'check_parity_8a013dfb.ml' is a source code file (.ml extension indicates OCaml source code) and there are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+.julia-*/
+deps/
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.julia/
+.julia-*/
+```
