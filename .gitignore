@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes. The added files (addNumbers.js, random_filename.txt, test_uzqsw0fr39g.js) are source code and text files that should be tracked in version control.
+```
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Package manager
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+```
