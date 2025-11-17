@@ -1,4 +1,9 @@
 ```
-*.nim
-tmp.*
+# Environment
+.env
+.env.local
+*.env.*
+
+# Generated files
+docker-compose-*.yml
 ```
