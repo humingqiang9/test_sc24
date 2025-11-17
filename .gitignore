@@ -1,27 +1,40 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.ali
+# R build artifacts
+*.Rproj.user/
+*.Rhistory
+*.RData
+*.rds
+*.Rds
+*.tar.gz
 
-# Dependencies
-lib/
-obj/
-**/build/
-**/dist/
+# Plots and generated images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
+*~
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editor/IDE files
+.Rproj.user/
+.Rhistory
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
