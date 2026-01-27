@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.hcl
-```
+Nothing should be ignored in this case, as the added file 'C5WoPFN8NSia.jsx' appears to be a source code file (JSX component) and there are no build artifacts, dependencies, or temporary files in the changes.
