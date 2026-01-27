@@ -1,24 +1,55 @@
 ```
-# Compiled files
-*.pyc
-*.pp
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.vvp
+*.hex
+*.bin
+*.out
+*.obj
+*.o
 
-# Cache directories
-__pycache__/
-*.cache
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
+*.exe
 
-# Logs and temp files
+# Simulation and synthesis tools
+sim/
+work/
 *.log
-*.tmp
+*.pb
+*.jou
+*.str
+*.tcl
+*.svi
+*.mem
 
-# Environment
+# Temporary files
+*.tmp
+*.bak
+*.~
+*~
+
+# Environment and system files
 .env
 .env.local
 *.env.*
+.DS_Store
+Thumbs.db
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.gcda
+*.gcno
 ```
