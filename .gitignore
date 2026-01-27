@@ -1,9 +1,1 @@
-```
-# SQL query files that might be generated
-*.sql
-
-# If these are temporary/query files, ignore them
-# Otherwise, SQL files are typically source code and should be versioned
-# Based on the pattern of having random-looking names, ignoring them
-syklqubcvc.sql
-```
+Nothing needs to be added to .gitignore since only a Ruby source file (`fruits.rb`) was added, which is a regular source code file that should not be ignored.
