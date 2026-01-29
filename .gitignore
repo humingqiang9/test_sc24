@@ -1,33 +1,34 @@
-```
-# JSON files that appear to be build artifacts or temporary files
-*.json
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.swiftdeps
+*.dSYM/
 
-# However, looking more carefully at the specific files, they seem like they could be legitimate API responses
-# If these are temporary/cache files, uncomment the line below
-# api_response.json
-# b5d0231987fa9396.json
-```
+# Dependencies
+Packages/
+.build/
+DerivedData/
 
-Wait, I need to reconsider this. Looking at the files again:
+# Environment
+.env
+.env.local
+.env.*
 
-- `api_response.json` - could be a legitimate data file
-- `b5d0231987fa9396.json` - looks like a cache or temporary file with a hash-like name
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
 
-Since the second file has a hash-like name, it's likely a temporary/cache file, but JSON files are typically source/config files that shouldn't be ignored unless clearly build artifacts. Both files are just JSON files without clear indication they are build artifacts that should be universally ignored.
+# Logs
+*.log
 
-Actually, reconsidering the rule: if the changes contain only source/config files like JSON, I should output nothing unless they're clearly generated/temporary. The first file is clearly named as an API response, and the second looks like a cached/processed version. But JSON files are generally source/config files.
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-However, since one file (`b5d0231987fa9396.json`) has a hash-like name which typically indicates a generated/temporary file, I should consider this as a temporary build artifact.
-
-Actually, re-reading the rules more carefully: JSON files are listed as source/config files that should not be ignored unless clearly generated or sensitive. The hash-like filename suggests it might be generated, but I'll err on the side of caution.
-
-```
-# Temporary/Cache JSON files with hash-like names
-*[a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9].json
-``` 
-
-No, this is overthinking it. The rule states that if the changes contain source/config files like `.json` and no build artifacts, output nothing. But in this case, the second file looks like a generated/temporary file. However, both are `.json` which are typically source files.
-
-Actually, neither of these files should be ignored - they're JSON files which are typically source/config files. The naming doesn't definitively indicate they're build artifacts that should be universally ignored.
-
-(empty output)
+# OS
+.DS_Store
+Thumbs.db
