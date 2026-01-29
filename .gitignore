@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The file 'ZRuNQStCpf.pl' appears to be a Perl source file, which should not be ignored.
+Nothing needs to be added to .gitignore since only a Python source file (`view_6ak9m7sz14.py`) was added, which is a regular source code file that should be tracked in version control.
