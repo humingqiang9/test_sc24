@@ -1,4 +1,1 @@
-```
-# Log files
-*.txt
-```
+Nothing should be ignored since only a Python source file (.py) was added without any build artifacts, dependencies, or temporary files.
