@@ -1,12 +1,34 @@
-```bash
-# Temporary and backup scripts
-*.sh.swp
-*.sh~
-backup_script.sh
-d57010781b6910ff.sh
+```
+# Ruby related
+*.gem
+*.rbc
+coverage/
+*.lock
+.env
+config/credentials/*.key
+.ruby-version
+.bundle/
 
-# General temp files
+# Dependencies
+vendor/bundle/
+vendor/cache/
+vendor/gems/
+vendor/ruby/
+
+# Logs
+*.log
+log/
+
+# Temp files
 *.tmp
 *.swp
-*~
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
 ```
