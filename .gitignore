@@ -1,9 +1,31 @@
 ```
-# SQL query files that might be generated
-*.sql
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# If these are temporary/query files, ignore them
-# Otherwise, SQL files are typically source code and should be versioned
-# Based on the pattern of having random-looking names, ignoring them
-syklqubcvc.sql
+# Environment
+.venv/
+venv/
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
 ```
